@@ -14,7 +14,7 @@
 ---
 
 ## 🔧 Technologies and Skills:
-- **Programming Languages**: Python, JavaScript/TypeScript, C++, C#.
+- **Programming Languages**: Python, JavaScript/TypeScript,
 - **Tools**: Docker, Git, Postman, Vim, iTerm2, Visual Studio Code.
 - **Machine Learning**: Prophet, pandas, scikit-learn.
 
@@ -22,12 +22,11 @@
 
 ## 📚 Latest Projects:
 - 🔮 **[RealEstateAI]**: Analyzing real estate prices in Kyiv using Prophet for forecasting.
-- 💡 **Coursera API**: Imported 100+ courses for structured learning.
 - 🌍 **Veteran Service**: Planning to build a platform to assist veterans in adapting to civilian life.
 
 ---
 
-## 🌟 Goals for 2025:
+## 🌟 Goals for 2026:
 - 🎓 Complete my Data Science Master's degree.
 - 📊 Secure a role in data analysis or IT.
 - 💻 Launch a marketing and data-focused agency.
