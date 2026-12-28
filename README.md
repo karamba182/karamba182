@@ -1,56 +1,25 @@
+<img src="./banner.svg" width="100%" alt="Yurii Tokar, R&D engineer and UAS test pilot">
 
-# Hi there! 👋 I'm Yurii Tokar
+I build flight-test software for drones and fly the tests myself. Bavaria, Germany.
 
-🎯 **Mission**: Building tools to empower people with data-driven decisions in life and business.
+| Project | What it does | Built with |
+|:--|:--|:--|
+| **Autonomous test flight** | Drone flies the whole outdoor test protocol on its own | ArduPilot, MAVLink |
+| **Test Pilot Edition** | Custom ground station: fighter-style HUD, voice altitude callouts, wind | QGroundControl |
+| **Flight data model** | Reads telemetry, returns pass or fail | Machine learning |
+| **Log automation** | Sorts logs, compares motors, writes the report | PowerShell |
+| **Bulk flashing rig** | Flashes devices in series on the production line | Own software and hardware |
 
----
+<sub>Company work, so the code is private.</sub>
 
-## 🧠 About Me:
-- 🎓 Master's in Marketing, Ph.D. candidate at NAU, and a Data Science Master's student at KNURE.
-- 🛠️ Developing projects in data analysis and machine learning.
-- 🌏 Creating services like to assist investors in making smarter decisions.
-- 🚀 Dreaming of simplifying AFU veterans' transition to civilian life through technology.
+![Python](https://img.shields.io/badge/Python-0b120e?style=flat-square&logo=python&logoColor=5df28a)
+![TypeScript](https://img.shields.io/badge/TypeScript-0b120e?style=flat-square&logo=typescript&logoColor=5df28a)
+![Docker](https://img.shields.io/badge/Docker-0b120e?style=flat-square&logo=docker&logoColor=5df28a)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-0b120e?style=flat-square&logo=kubernetes&logoColor=5df28a)
+![Terraform](https://img.shields.io/badge/Terraform-0b120e?style=flat-square&logo=terraform&logoColor=5df28a)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-0b120e?style=flat-square&logo=githubactions&logoColor=5df28a)
+![Grafana](https://img.shields.io/badge/Grafana-0b120e?style=flat-square&logo=grafana&logoColor=5df28a)
 
----
+**Before:** military UAV pilot and instructor, 5,000+ sorties · DevOps tech lead at SoftServe · MSc Data Science, PhD Marketing
 
-## 🔧 Technologies and Skills:
-- **Programming Languages**: Python, JavaScript/TypeScript,
-- **Tools**: Docker, Git, Postman, Vim, iTerm2, Visual Studio Code.
-- **Machine Learning**: Prophet, pandas, scikit-learn.
-
----
-
-## 📚 Latest Projects:
-- 🔮 **[RealEstateAI]**: Analyzing real estate prices in Kyiv using Prophet for forecasting.
-- 🌍 **Veteran Service**: Planning to build a platform to assist veterans in adapting to civilian life.
-
----
-
-## 🌟 Goals for 2026:
-- 🎓 Complete my Data Science Master's degree.
-- 📊 Secure a role in data analysis or IT.
-- 💻 Launch a marketing and data-focused agency.
-
----
-
-## 💬 Let's Connect:
-- 📧 Email: yura.tokar@gmail.com
-- 💼 LinkedIn: [linkedin.com/in/YuriiTokar](https://www.linkedin.com/in/yuriy-tokar/)
-
----
-
-⭐️ If you like my projects, consider giving them a star and sharing your feedback!
-<!--
-**karamba182/karamba182** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[LinkedIn](https://www.linkedin.com/in/yuriy-tokar/) · [yura.tokar@gmail.com](mailto:yura.tokar@gmail.com)
